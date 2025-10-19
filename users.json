@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Bác sĩ Nguyễn Hữu Huy",
+    "email": "doctorHuy@gmail.com",
+    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "role": "doctor"
+  },
+  {
+    "id": 2,
+    "name": "Bác sĩ Dũng Hoàng",
+    "email": "doctorHuy@gmail.com",
+    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "role": "doctor"
+  },
+  {
+    "id": 3,
+    "name": "Admin",
+    "email": "admin@gmail.com",
+    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "role": "admin"
+  },
+  {
+    "id": 1760796376367,
+    "email": "huydeptrai@gmail.com",
+    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "role": "user"
+  }
+]
