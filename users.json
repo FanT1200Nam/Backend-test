@@ -4,26 +4,60 @@
     "name": "Bác sĩ Nguyễn Hữu Huy",
     "email": "doctorHuy@gmail.com",
     "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
-    "role": "doctor"
+    "role": "doctor",
+    "major": "nội-tổng-quát"
   },
   {
     "id": 2,
     "name": "Bác sĩ Dũng Hoàng",
-    "email": "doctorHuy@gmail.com",
+    "email": "doctorDung@gmail.com",
     "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
-    "role": "doctor"
+    "role": "doctor",
+    "major": "cơ-xương-khớp"
   },
   {
     "id": 3,
+    "name": "Bác sĩ Trần Quang Lâm",
+    "email": "doctorLam@gmail.com",
+    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "role": "doctor",
+    "major": "răng-hàm-mặt"
+  },
+  {
+    "id": 4,
+    "name": "Bác sĩ Bùi Đạt",
+    "email": "doctorDat@gmail.com",
+    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "role": "doctor",
+    "major": "da-liễu"
+  },
+  {
+    "id": 5,
+    "name": "Bác sĩ Phạm Văn Kiên",
+    "email": "doctorKien@gmail.com",
+    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "role": "doctor",
+    "major": "tim-mạch"
+  },
+  {
+    "id": 6,
     "name": "Admin",
     "email": "admin@gmail.com",
     "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
     "role": "admin"
   },
   {
-    "id": 1760796376367,
+    "id": 1760877170042,
+    "name": "lamdeptrai",
+    "email": "lamdeptrai@gmail.com",
+    "password": "$2b$10$vKU4DhZE.KnaX4oO5MsyYOOpB5mczajOdmU8aCX.9cWPTtPchAjwC",
+    "role": "user"
+  },
+  {
+    "id": 1760879236752,
+    "name": "huydeptrai",
     "email": "huydeptrai@gmail.com",
-    "password": "$2b$10$v/W99evoOOpDZkhU4J9tne9Mf3.XJDTomf1EA7tj.anl3G8GYNHCa",
+    "password": "$2b$10$j86Zjzzhjrlovcga2261AeMQlleyBAaDwGox2dFbSOoSU0d7CXDBm",
     "role": "user"
   }
 ]
